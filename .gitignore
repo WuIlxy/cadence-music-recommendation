@@ -1,0 +1,46 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.venv/
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Environment variables
+.env
+.env.local
+
+# Data files (large)
+*.tar.gz
+*.zip
+*.csv.gz
+
+# Model files (large)
+*.bin
+*.pt
+*.pth
+*.onnx
+
+# Personal files
+resume*.tex
+*.aux
+*.log
+*.out
